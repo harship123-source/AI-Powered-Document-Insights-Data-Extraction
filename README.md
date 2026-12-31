@@ -44,7 +44,7 @@ See the [final presentation](Pfizer%20Final%20Presentation%20.pdf) for the full 
 
 | Path | Contents |
 |---|---|
-| [Enhanced_Document_Q&A_System_with_Intelligent_RAG_Pipeline.ipynb](Enhanced_Document_Q%26A_System_with_Intelligent_RAG_Pipeline.ipynb) | Final pipeline and chatbot (start here) |
+| [Document_QA_RAG_Pipeline_clean.ipynb]() | Final pipeline and chatbot (start here) |
 | [Gradio_Chatbot.ipynb](Gradio_Chatbot.ipynb) | Base chat interface template |
 | [rag pipeline/](rag%20pipeline) | Earlier RAG pipelines |
 | [prep_activities/](prep_activities) | Practice notebooks on chatbots, chunking, and embeddings |
